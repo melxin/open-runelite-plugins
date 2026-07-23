@@ -1,0 +1,14 @@
+[{
+  "projectUrl": "",
+  "provider": "melxin",
+  "name": "LoopedPluginExample",
+  "description": "An example of a looped plugin.",
+  "id": "loopedpluginexample-plugin",
+  "releases": [{
+    "date": "2026-07-23",
+    "sha512sum": "09D21385C068824F9CC5DE9B977693163C60D350A1EABD4FB991191976D1EDDD9D85ABF883A54FA66450AF9C9A1CDF1D8EA32FEE24557DAA0403AAF7ECB31E86",
+    "version": "0.0.1",
+    "url": "https://github.com/melxin/open-runelite-plugins/blob/master/release/example-looped-plugin-0.0.1.jar?raw=true",
+    "requires": "^1.0.0"
+  }]
+}]
